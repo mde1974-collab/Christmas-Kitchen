@@ -1,1 +1,16 @@
-{"name":"Christmas Kitchen","short_name":"Christmas","start_url":"./","scope":"./","display":"standalone","background_color":"#f5f3ed","theme_color":"#173d30","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "Edwards Christmas Kitchen",
+  "short_name": "Edwards Xmas",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ed",
+  "theme_color": "#173d30",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
